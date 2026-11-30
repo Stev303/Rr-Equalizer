@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.RrEqualizer" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#090D10</item>
+        <item name="android:navigationBarColor">#090D10</item>
+    </style>
+</resources>
